@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-madras-resume-template?ref=github)
 
-![IIT Madras Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fcdd-f0d9-766e-af57-d939b1a28a17/1796249106808.webp)
+![IIT Madras Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fcdd-f0d9-766e-af57-d939b1a28a17/1796249106808.webp)
 
 [Download the sample PDF](iit-madras-resume-template.pdf)
 
